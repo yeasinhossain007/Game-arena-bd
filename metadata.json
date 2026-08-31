@@ -1,0 +1,7 @@
+{
+  "name": "GameArena BD",
+  "description": "Bangladesh Esports & Gaming Tournament Platform featuring live tournaments, team & solo registrations, brackets, leaderboards, and player profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
